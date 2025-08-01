@@ -1,0 +1,32 @@
+h1{
+    color: pink;
+    font-family:fantasy;
+}
+
+h2{
+    color: purple;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+p{
+    color:black;
+    font-family:cursive;
+}
+
+ul{
+    list-style-image: url('images/pointer-icon.png')
+}
+
+ol{
+    list-style-type:upper-roman;
+}
+#menu-bar a{
+    text-decoration:none;
+    background-color:bisque;
+    padding: 10px;
+    font-family:fantasy;
+}
+#menu-bar a:hover{
+    background-color: darksalmon;
+    color:white;
+}
